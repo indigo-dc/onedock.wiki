@@ -46,4 +46,4 @@ $ ./create-lxc ashlan --create
 $ lxc-attach -n ashlan
 ```
 
-Now you can go to section [using ONEDock](#4-using-onedock), and start using ONE.
+Now you can go to section [using ONEDock](https://github.com/indigo-dc/onedock/wiki/Using-ONEDock), and start using ONE.
