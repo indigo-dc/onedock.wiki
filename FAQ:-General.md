@@ -2,7 +2,7 @@
 1. <a href="#how">But, how does it work?</a>
 1. <a href="#docker">This looks similar to ONE-enabled Docker-Machine. Is it?</a>
 1. <a href="#interaction">Containers are different to VMs. Will the user interaction be different when using ONEDock?</a>
-1. <a href="#cool">Cool! How does it work?</a>
+1. <a href="#use">Cool! How does it work?</a>
 1. <a href="#network">Wait a minute. You need to configure the network, right?</a>
 1. <a href="#caveat">Sounds like magic! What is the caveat?</a>
 
@@ -26,8 +26,8 @@ Instead, ONEDock deploys Docker containers on top of bare-metal nodes, thus cons
 ### Containers are different to VMs. Will the user interaction be different when using ONEDock?
 No. ONEDock almost fully integrates with OpenNebula, so the user can use the common ONE commands (i.e. onevm, oneimage, etc.) to interact with ONEDock. The very same interaction is maintained but, instead of deploying VMs, Docker containers are deployed.
 
-<a name="cool" />
-### Cool! How does it work?
+<a name="use" />
+### Cool! How can I use it?
 1. You register an image using the ``oneimage`` command
 2. ONEDock will download the image from Docker Hub
 3. You request a VM that uses that image
