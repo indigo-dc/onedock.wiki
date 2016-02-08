@@ -1,6 +1,11 @@
+1. <a href="#vagrant">Using Vagrant</a>
+1. <a href="#metal">Using it in a VM (or bare metal)</a>
+1. <a href="#lxc">Using it into a lxc container</a>
+
 In the folder ```install``` you have a set of scripts that will help you deploy a testing environment.
 
-### 5.1 Scenario #1: Using Vagrant
+<a name="vagrant" />
+### Using Vagrant
 
 1. Install [Vagrant](http://vagrantup.com/)
 2. cd vagrant
@@ -14,7 +19,8 @@ This installs OpenNebula with OneDock support.
 
 You can use ``onevm show`` to find out the IP and connect to the container using SSH.
 
-### 5.2 Scenario #2: Using it in a VM (or bare metal)
+<a name="metal" />
+### Using it in a VM (or bare metal)
 
 Clone the repository and get into the folder
 ```bash
@@ -35,7 +41,8 @@ Then install as needed
 5. Follow the instructions in _Installation_ section or execute
       ``` $ sudo ./install/install-onedock ```
 
-### 5.3 Scenario #3: Using it into a lxc container
+<a name="lxc" />
+### Using it into a lxc container
 
 If you want a single-node stand-alone installation of ONEDock, you can get a running _lxc_ container in an ubuntu 14.04 distro by simply executing the next commands (this installation assumes that you have installed lxc):
 
