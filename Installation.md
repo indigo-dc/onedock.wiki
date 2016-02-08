@@ -1,11 +1,26 @@
-### 3.1 Front-end node
+1. <a href="#front">Front-end node</a>
+  1. <a href="#front-prerrequisites">Prerrequisites</a>
+    1. <a href="#front-one">OpenNebula</a>
+    1. <a href="#front-docker">Docker</a>
+    1. <a href="#front-packages">Required packages</a>
+  1. <a href="#front-install">Installation of ONEDock and activating it in ONE</a>
+1. <a href="#nodes">Computing nodes</a>
+  1. <a href="#nodes-install">Installation of OpenNebula, Docker and the required packages</a>
+    1. <a href="#nodes-one">OpenNebula</a>
+    1. <a href="#nodes-docker">Docker</a>
+    1. <a href="#nodes-packages">Required packages</a>
+    1. <a href="#nodes-code">Full code for impatients</a>
+  1. <a href="#nodes-onedock">Preparing ONE for ONEDock</a>
 
-#### 3.1.1 Prerrequisites
-
-##### 3.1.1.1. OpenNebula
+<a name="front" />
+### Front-end node
+<a name="front-prerrequisites" />
+#### Prerrequisites
+<a name="front-one" />
+##### OpenNebula
 You have to install OpenNebula (i.e. installing the opennebula-node package, the shared directories, the network bridge, etc.). That means that the OpenNebula node should be installed as if it was going to run KVM Virtual Machines. You can follow the instructions in the official OpenNebula documentation (e.g. [for Ubuntu](http://docs.opennebula.org/4.14/design_and_installation/quick_starts/qs_ubuntu_kvm.html)).
-
-##### 3.1.1.2 Docker
+<a name="front-docker" />
+##### Docker
 Then you have to install Docker, according to the official documentation (e.g. for [Ubuntu](https://docs.docker.com/engine/installation/ubuntulinux/)).
 
 You need to install a Docker Registry v2.0 that is usable from all the nodes. Its name must be included in the variable ```LOCAL_SERVER``` in the file ```/var/lib/one/remotes/onedock.conf```.
@@ -20,15 +35,15 @@ cp domain.crt /usr/local/share/ca-certificates/
 cp domain.crt /etc/docker/certs.d/onedockdemo:5000/
 update-ca-certificates
 ```
-
-##### 3.1.1.3 Required packages
+<a name="front-packages" />
+##### Required packages
 Now install the required packages: jq, xmlstarlet, qemu-utils and bridge-utils.
 
 ```bash
 apt-get -y install jq xmlstarlet qemu-utils bridge-utils.
 ```
-
-#### 3.1.2 Installation of ONEDock and activating it in ONE
+<a name="front-install" />
+#### Installation of ONEDock and activating it in ONE
 
 Once OpenNebula, Docker, a Docker Registry and the required packages have been installed, you can install ONEDock as follows (as root user):
 
@@ -78,14 +93,15 @@ DATASTORE_MAD = [
     arguments  = "-t 15 -d dummy,fs,vmfs,lvm,ceph,dev,onedock"
 ]
 ```
-### 3.2 Computing nodes
-
-#### 3.2.1 Installation of OpenNebula, Docker and the required packages
-
-##### 3.2.1.1. OpenNebula
+<a name="nodes" />
+### Computing nodes
+<a name="nodes-install" />
+#### Installation of OpenNebula, Docker and the required packages
+<a name="nodes-one" />
+##### OpenNebula
 You have to install OpenNebula (i.e. installing the opennebula-node package, the shared directories, the network bridge, etc.). That means that the OpenNebula node should be installed as if it was going to run KVM Virtual Machines. You can follow the instructions in the official OpenNebula documentation (e.g. [for Ubuntu](http://docs.opennebula.org/4.14/design_and_installation/quick_starts/qs_ubuntu_kvm.html)).
-
-##### 3.2.1.2 Docker
+<a name="nodes-docker" />
+##### Docker
 Then you have to install Docker, according to the official documentation (e.g. for [Ubuntu](https://docs.docker.com/engine/installation/ubuntulinux/)).
 
 _REMEMBER_ to install the certificates of your Docker registry in the proper directories. The most easy way to install the certificate is to copy it into the folder ```/etc/docker/certs.d/$HOSTNAME:5000/```. But you should copy it for the whole system in case that you want to use other commands (e.g. curl).
@@ -98,15 +114,15 @@ cp domain.crt /usr/local/share/ca-certificates/
 cp domain.crt /etc/docker/certs.d/onedockdemo:5000/
 update-ca-certificates
 ```
-
-##### 3.2.1.3 Required packages
+<a name="nodes-packages" />
+##### Required packages
 Now install the required packages: jq, xmlstarlet, qemu-utils and bridge-utils.
 
 ```bash
 apt-get -y install jq xmlstarlet qemu-utils bridge-utils.
 ```
-
-##### 3.2.1.4 Full code for impatients
+<a name="nodes-code" />
+##### Full code for impatients
 
 If you are impatient, you can try the following code, which works for Ubuntu 14.04, but this step is very dependent from your installation and you should check out what are you doing:
 
@@ -150,8 +166,8 @@ iface br0 inet dhcp
     bridge_fd       0
 EOT
 ```
-
-#### 3.2.2 Preparing ONE for ONEDock
+<a name="nodes-onedock" />
+#### Preparing ONE for ONEDock
 
 You need to update the file ```/etc/sudoers.d/opennebula``` to add the file that will configure the network. You need to add the line
 
