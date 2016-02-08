@@ -2,7 +2,7 @@
 1. <a href="#how">But, how does it work?</a>
 1. <a href="#docker">This looks similar to ONE-enabled Docker-Machine. Is it?</a>
 1. <a href="#interaction">Containers are different to VMs. Will the user interaction be different when using ONEDock?</a>
-1. <a href="#use">Cool! How does it work?</a>
+1. <a href="#use">Cool! How can I use it?</a>
 1. <a href="#network">Wait a minute. You need to configure the network, right?</a>
 1. <a href="#caveat">Sounds like magic! What is the caveat?</a>
 
