@@ -13,4 +13,7 @@
     * [ONEDock](https://github.com/indigo-dc/onedock/wiki/CentOS-7#preparing-one-for-onedock)
 * [Using ONEDock](https://github.com/indigo-dc/onedock/wiki/Using-ONEDock)
 * [Quick deployment of a testing environment](https://github.com/indigo-dc/onedock/wiki/Quick-deployment-of-a-testing-environment)
+    * [Vagrant](https://github.com/indigo-dc/onedock/wiki/Quick-deployment-of-a-testing-environment#using-vagrant)
+    * [VM or Bare Metal](https://github.com/indigo-dc/onedock/wiki/Quick-deployment-of-a-testing-environment#using-it-in-a-vm-or-bare-metal)
+    * [Lxc](https://github.com/indigo-dc/onedock/wiki/Quick-deployment-of-a-testing-environment#using-it-into-a-lxc-container)
 * [Advanced usage](https://github.com/indigo-dc/onedock/wiki/Advanced-usage)
