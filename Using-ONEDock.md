@@ -58,6 +58,7 @@ AR=[TYPE = "IP4", IP = "172.17.10.1", SIZE = "100" ]
 EOF
 $ onevnet create docker-private.net
 ```
+[[gifs/onevnet.gif]]
 
 In this example we assume that the we are using the ```docker0``` bridge, and it allows packet forwarding and network access to the containers, but you can create your own bridges (e.g. br0, br1, etc.) to configure your network as usual.
 
@@ -85,6 +86,8 @@ Now you should add some virtualization hosts, as usual. You can use the onedock 
 ```bash
 $ onehost create $HOSTNAME -i onedock -v onedock -n dummy
 ```
+[[gifs/onehost.gif]]
+
 The use of $HOSTNAME in this particular case is for using the OpenNebula front-end as one of the hosts on which to deploy containers.
 
 <a name="deployment" />
@@ -95,7 +98,12 @@ Finally you can deploy one Docker container out of that image:
 ```bash
 onevm create --memory 512 --cpu 1 --disk ubuntu --nic private --net_context
 ```
-
+[[gifs/onevm.gif]]
 (where the parameter --disk ubuntu points to the just created image id).
 
+To be able to use the container you have to wait until it's in "runn" state:
+[[gifs/onevm_ready.gif]]
+
 Notice that the very same OpenNebula interfaces are used but instead of deploying a VM, a Docker container.
+You can see how the container uses the resources available from the onehost and how the image is deployed as a docker container:
+[[gifs/onehost_docker.gif]]
