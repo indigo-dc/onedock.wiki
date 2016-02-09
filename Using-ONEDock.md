@@ -17,6 +17,8 @@ TM_MAD=onedock
 EOF
 $ onedatastore create onedock.ds
 ```
+[[gifs/onedatastore.gif]]
+
 <a name="images" />
 # Creating images
 First, switch to the oneadmin account:
