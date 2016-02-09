@@ -37,7 +37,8 @@ DESCRIPTION="Ubuntu Trusty with SSHd"
 EOF
 $ oneimage create -d onedock ubuntu-docker.tmpl
 ```
-
+[[gifs/oneimage.gif]]
+[[gifs/oneimage_ready.gif]]
 The PATH can be set to a real image in docker hub (prepending _docker://_ and using the docker hub notation) or to a docker image file exported by using the command ```docker save```. In case that the path points to a docker resource, ONEDock will download it to the local registry to avoid that the internal nodes have to get it from the Internet.
 
 <a name="network" />
