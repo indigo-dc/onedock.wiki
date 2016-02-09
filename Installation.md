@@ -1,28 +1,17 @@
-1. <a href="#ubuntu-front">Ubuntu 14.04</a>
-  1. <a href="#ubuntu-front">Front-end node</a>
-    1. <a href="#ubuntu-front-prerrequisites">Prerrequisites</a>
-      1. <a href="#ubuntu-front-one">OpenNebula</a>
-      1. <a href="#ubuntu-front-docker">Docker</a>
-      1. <a href="#ubuntu-front-packages">Required packages</a>
-    1. <a href="#ubuntu-front-install">Installation of ONEDock and activating it in ONE</a>
-  1. <a href="#ubuntu-nodes">Computing nodes</a>
-    1. <a href="#ubuntu-nodes-install">Installation of OpenNebula, Docker and the required packages</a>
-      1. <a href="#ubuntu-nodes-one">OpenNebula</a>
-      1. <a href="#ubuntu-nodes-docker">Docker</a>
-      1. <a href="#ubuntu-nodes-packages">Required packages</a>
-      1. <a href="#ubuntu-nodes-code">Full code for impatients</a>
-    1. <a href="#ubuntu-nodes-onedock">Preparing ONE for ONEDock</a>
-1. <a href="#centos-front">CentOS 7</a>
-  1. <a href="#centos-front">Front-end node</a>
-    1. <a href="#centos-front-prerrequisites">Prerrequisites</a>
-      1. <a href="#centos-front-one">OpenNebula</a>
-      1. <a href="#centos-front-docker">Docker</a>
-      1. <a href="#centos-front-packages">Required packages</a>
-    1. <a href="#centos-front-install">Installation of ONEDock and activating it in ONE</a>
-  1. <a href="#centos-nodes">Computing nodes</a>
-    1. <a href="#centos-nodes-install">Installation of OpenNebula, Docker and the required packages</a>
-      1. <a href="#centos-nodes-one">OpenNebula</a>
-      1. <a href="#centos-nodes-docker">Docker</a>
-      1. <a href="#centos-nodes-packages">Required packages</a>
-      1. <a href="#centos-nodes-code">Full code for impatients</a>
-    1. <a href="#centos-nodes-onedock">Preparing ONE for ONEDock</a>
+1. [Ubuntu 14.04](https://github.com/indigo-dc/onedock/wiki/Ubuntu-14.04)
+  1. [Front-end node](https://github.com/indigo-dc/onedock/wiki/Ubuntu-14.04#front-end-node)
+    1. [Prerrequisites](https://github.com/indigo-dc/onedock/wiki/Ubuntu-14.04#prerrequisites)
+      1. [OpenNebula](https://github.com/indigo-dc/onedock/wiki/Ubuntu-14.04#opennebula)
+      1. [Docker](https://github.com/indigo-dc/onedock/wiki/Ubuntu-14.04#docker)
+      1. [Required packages](https://github.com/indigo-dc/onedock/wiki/Ubuntu-14.04#required-packages)
+    1. [Installation of ONEDock and activating it in ONE](https://github.com/indigo-dc/onedock/wiki/Ubuntu-14.04#installation-of-onedock-and-activating-it-in-one)
+  1. [Computing nodes](https://github.com/indigo-dc/onedock/wiki/Ubuntu-14.04#computing-nodes)
+    1. [Installation of OpenNebula, Docker and the required packages](https://github.com/indigo-dc/onedock/wiki/Ubuntu-14.04#installation-of-opennebula-docker-and-the-required-packages)
+      1. [OpenNebula](https://github.com/indigo-dc/onedock/wiki/Ubuntu-14.04#opennebula-1)
+      1. [Docker](https://github.com/indigo-dc/onedock/wiki/Ubuntu-14.04#docker-1)
+      1. [Required packages](https://github.com/indigo-dc/onedock/wiki/Ubuntu-14.04#required-packages-1)
+      1. [Full code for impatients](https://github.com/indigo-dc/onedock/wiki/Ubuntu-14.04#full-code-for-impatients)
+    1. [Preparing ONE for ONEDock](https://github.com/indigo-dc/onedock/wiki/Ubuntu-14.04#preparing-one-for-onedock)
+
+
+1. [CentOS 7](https://github.com/indigo-dc/onedock/wiki/CentOS-7)
