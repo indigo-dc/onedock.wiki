@@ -5,7 +5,7 @@
 In the folder ```install``` you have a set of scripts that will help you deploy a testing environment.
 
 <a name="vagrant" />
-### Using Vagrant
+# Using Vagrant
 
 1. Install [Vagrant](http://vagrantup.com/)
 2. cd vagrant
@@ -17,10 +17,10 @@ This installs OpenNebula with OneDock support.
 5. sudo su - oneadmin
 6. onevm create --memory 512 --cpu 1 --disk ubuntu --nic private --net_context
 
-You can use ``onevm show`` to find out the IP and connect to the container using SSH.
+You can use `onevm show` to find out the IP and connect to the container using SSH.
 
 <a name="metal" />
-### Using it in a VM (or bare metal)
+# Using it in a VM (or bare metal)
 
 Clone the repository and get into the folder
 ```bash
@@ -30,19 +30,14 @@ $ cd onedock
 
 Then install as needed
 
-1. Install ONE
-      ``` $ sudo ./install/install-one ```
-2. Install Docker
-      ``` $ sudo ./install/install-docker ```
-3. Install the docker-registry
-      ``` $ sudo ./install/install-registry ```
-4. Launch the docker-registry
-      ``` $ sudo ./install/launch-registry ```
-5. Follow the instructions in _Installation_ section or execute
-      ``` $ sudo ./install/install-onedock ```
+1. Install ONE ` $ sudo ./install/install-one `
+2. Install Docker ` $ sudo ./install/install-docker `
+3. Install the docker-registry ` $ sudo ./install/install-registry `
+4. Launch the docker-registry ` $ sudo ./install/launch-registry `
+5. Follow the instructions in the [_Installation_](https://github.com/indigo-dc/onedock/wiki/Installation) section or execute ` $ sudo ./install/install-onedock `
 
 <a name="lxc" />
-### Using it into a lxc container
+# Using it into a lxc container
 
 If you want a single-node stand-alone installation of ONEDock, you can get a running _lxc_ container in an ubuntu 14.04 distro by simply executing the next commands (this installation assumes that you have installed lxc):
 

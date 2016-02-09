@@ -1,6 +1,6 @@
 Onedock tries to be more than an proof of concept and that is why it tries to provide some advanced features to better using the containers as VMs.
 
-### Overriding the command in the docker image
+# Overriding the command in the docker image
 
 The default behaviour of onedock is to execute the container as-is, including the "daemonizing" flag (-d). That means that the command that is executed inside the container is the one included in the Dockerfile used for its creation. You can check it by issuing the next command:
 

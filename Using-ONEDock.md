@@ -5,7 +5,7 @@
 1. <a href="#deployment">Docker container deployment</a>
 
 <a name="datastore" />
-### Creating the datastore
+# Creating the datastore
 
 To create the datastore you just have to create a new datastore using the onedock type for both datastores and transfer manager. An example (as oneadmin):
 
@@ -18,7 +18,7 @@ EOF
 $ onedatastore create onedock.ds
 ```
 <a name="images" />
-### Creating images
+# Creating images
 First, switch to the oneadmin account:
 ```
 sudo su - oneadmin
@@ -39,7 +39,7 @@ $ oneimage create -d onedock ubuntu-docker.tmpl
 The PATH can be set to a real image in docker hub (prepending _docker://_ and using the docker hub notation) or to a docker image file exported by using the command ```docker save```. In case that the path points to a docker resource, ONEDock will download it to the local registry to avoid that the internal nodes have to get it from the Internet.
 
 <a name="network" />
-### Creating a virtual network
+# Creating a virtual network
 
 You have to create a virtual network to be used for the containers. An example (as oneadmin), that has to be customized for your network and your bridge:
 ```bash
@@ -59,7 +59,7 @@ In this example we assume that the we are using the ```docker0``` bridge, and it
 
 This example also assumes some specific network parameters, but you should set the parameters of your network (i.e. IP address, DNS, gateway etc.).
 
-You can list the details of the ``docker0` interface to find out the correct values for DNS and GATEWAY:
+You can list the details of the `docker0` interface to find out the correct values for DNS and GATEWAY:
 ```
 $ ifconfig docker0
 docker0   Link encap:Ethernet  HWaddr 02:42:cd:ae:8a:e2  
@@ -74,7 +74,7 @@ docker0   Link encap:Ethernet  HWaddr 02:42:cd:ae:8a:e2
 In the previous example, these should be set to 172.17.0.1.
 
 <a name="host" />
-### Adding a virtualization host
+# Adding a virtualization host
 
 Now you should add some virtualization hosts, as usual. You can use the onedock VMM:
 
@@ -84,7 +84,7 @@ $ onehost create $HOSTNAME -i onedock -v onedock -n dummy
 The use of $HOSTNAME in this particular case is for using the OpenNebula front-end as one of the hosts on which to deploy containers.
 
 <a name="deployment" />
-### Docker container deployment
+# Docker container deployment
 
 Finally you can deploy one Docker container out of that image:
 
