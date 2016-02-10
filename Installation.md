@@ -15,3 +15,15 @@
 
 
 1. [CentOS 7](https://github.com/indigo-dc/onedock/wiki/CentOS-7)
+  1. [Front-end node](https://github.com/indigo-dc/onedock/wiki/CentOS-7#front-end-node)
+    1. [Prerrequisites](https://github.com/indigo-dc/onedock/wiki/CentOS-7#prerrequisites)
+      1. [OpenNebula](https://github.com/indigo-dc/onedock/wiki/CentOS-7#opennebula)
+      1. [Docker](https://github.com/indigo-dc/onedock/wiki/CentOS-7#docker)
+      1. [Required packages](https://github.com/indigo-dc/onedock/wiki/CentOS-7#required-packages)
+    1. [Installation of ONEDock and activating it in ONE](https://github.com/indigo-dc/onedock/wiki/CentOS-7#installation-of-onedock-and-activating-it-in-one)
+  1. [Computing nodes](https://github.com/indigo-dc/onedock/wiki/CentOS-7#computing-nodes)
+    1. [Installation of OpenNebula, Docker and the required packages](https://github.com/indigo-dc/onedock/wiki/CentOS-7#installation-of-opennebula-docker-and-the-required-packages)
+      1. [OpenNebula](https://github.com/indigo-dc/onedock/wiki/CentOS-7#opennebula-1)
+      1. [Docker](https://github.com/indigo-dc/onedock/wiki/CentOS-7#docker-1)
+      1. [Required packages](https://github.com/indigo-dc/onedock/wiki/CentOS-7#required-packages-1)
+    1. [Preparing ONE for ONEDock](https://github.com/indigo-dc/onedock/wiki/CentOS-7#preparing-one-for-onedock)
