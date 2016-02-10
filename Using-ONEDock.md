@@ -4,6 +4,11 @@
 1. <a href="#host">Adding a virtualization host</a>
 1. <a href="#deployment">Docker container deployment</a>
 
+All this examples have been carried out using the _oneadmin_ user. If you installed opennebula successfully you should be able to switch to the oneadmin account:
+```
+sudo su - oneadmin
+```
+
 <a name="datastore" />
 # Creating the datastore
 
@@ -21,10 +26,6 @@ $ onedatastore create onedock.ds
 
 <a name="images" />
 # Creating images
-First, switch to the oneadmin account:
-```
-sudo su - oneadmin
-```
 
 Then you have to create a image in the new datastore. An example (as oneadmin):
 
