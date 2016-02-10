@@ -105,5 +105,5 @@ To be able to use the container you have to wait until it's in "runn" state:
 [[gifs/onevm_ready.gif]]
 
 Notice that the very same OpenNebula interfaces are used but instead of deploying a VM, a Docker container.
-You can see how the container uses the resources available from the onehost and how the image is deployed as a docker container:
+You can see how the container uses the resources available from onehost and how the image is deployed as a docker container:
 [[gifs/onehost_docker.gif]]
