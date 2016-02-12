@@ -30,11 +30,13 @@ $ cd onedock
 
 Then install as needed
 
-1. Install ONE ` $ sudo ./install/install-one `
-2. Install Docker ` $ sudo ./install/install-docker `
-3. Install the docker-registry ` $ sudo ./install/install-registry `
-4. Launch the docker-registry ` $ sudo ./install/launch-registry `
-5. Follow the instructions in the [_Installation_](https://github.com/indigo-dc/onedock/wiki/Installation) section or execute ` $ sudo ./install/install-onedock `
+1. Install ONE ` $ sudo ./install/ubuntu/install-one `
+2. Install Docker ` $ sudo ./install/ubuntu/install-docker `
+3. Install the docker-registry ` $ sudo ./install/ubuntu/install-registry `
+4. Launch the docker-registry ` $ sudo ./install/ubuntu/launch-registry `
+5. Follow the instructions in the [_Installation_](https://github.com/indigo-dc/onedock/wiki/Installation) section or execute ` $ sudo ./install/ubuntu/install-onedock `
+
+In this example we use the ubuntu scripts, but be aware that there are also scripts to install ONEDock in CentOS7.
 
 <a name="lxc" />
 # Using it into a lxc container
@@ -43,7 +45,7 @@ If you want a single-node stand-alone installation of ONEDock, you can get a run
 
 ```bash
 $ git clone https://github.com/indigo-dc/onedock
-$ cd onedock/install
+$ cd onedock/install/lxc
 $ ./create-lxc ashlan --create
 $ lxc-attach -n ashlan
 ```

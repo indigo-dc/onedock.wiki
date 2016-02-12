@@ -8,10 +8,10 @@
   1. <a href="#nodes">Computing nodes</a>
     1. <a href="#nodes-install">Installation of OpenNebula, Docker and the required packages</a>
       1. <a href="#nodes-one">OpenNebula</a>
-      1. <a href="#nodes-docker">Docker</a>
       1. <a href="#nodes-packages">Required packages</a>
-      1. <a href="#nodes-code">Full code for impatients</a>
-    1. <a href="#nodes-onedock">Preparing ONE for ONEDock</a>
+  1. <a href="#onedock">Preparing ONE for ONEDock</a>
+  1. <a href="#issues">Installation issues</a>
+
 
 <a name="front" />
 # Front-end node
@@ -20,20 +20,30 @@
 <a name="front-one" />
 ### OpenNebula
 You have to install OpenNebula (i.e. installing the opennebula-node package, the shared directories, the network bridge, etc.). That means that the OpenNebula node should be installed as if it was going to run KVM Virtual Machines. You can follow the instructions in the official [OpenNebula documentation](http://docs.opennebula.org/4.14/design_and_installation/quick_starts/qs_centos7_kvm.html).
+
+If you have issues with the _nfs_ service enable first the _rcpbind_ service and try again. To enable _rcpbind_ use the following commands:
+
+```bash
+systemctl enable rpcbind
+systemctl start rpcbind
+```
+
 <a name="front-docker" />
 ### Docker
 Then you have to install Docker, according to the official [Docker documentation](https://docs.docker.com/engine/installation/linux/centos/).
 
-You need to install a Docker Registry v2.0 that is usable from all the nodes. Its name must be included in the variable ```LOCAL_SERVER``` in the file ```/var/lib/one/remotes/onedock.conf```.
+You need to install a Docker Registry v2.0 that is usable from all the nodes. Its name must be included in the variable `LOCAL_SERVER` in the file `/var/lib/one/remotes/onedock.conf`.
 
-_REMEMBER_ to install the certificates of your Docker registry in the proper directories. The most easy way to install the certificate is to copy it into the folder ```/etc/docker/certs.d/$HOSTNAME:5000/```. But you should copy it for the whole system in case that you want to use other commands (e.g. curl).
+_REMEMBER_ to install the certificates of your Docker registry in the proper directories. The most easy way to install the certificate is to copy it into the folder `/etc/docker/certs.d/$HOSTNAME:5000/`. But you should copy it for the whole system in case that you want to use other commands (e.g. curl).
 
-For the case of CentOS 7, you can use a code like this:
+In case of CentOS 7, you can use the following code:
 
 ```bash
 mkdir -p /etc/docker/certs.d/$HOSTNAME:5000/
 cp /var/lib/docker-registry/certs/domain.crt /etc/docker/certs.d/$HOSTNAME\:5000/
-cp /var/lib/docker-registry/certs/domain.crt /etc/pki/tls/certs/
+cp /var/lib/docker-registry/certs/domain.crt /etc/pki/ca-trust/source/anchors/
+update-ca-trust extract
+service docker restart
 ```
 <a name="front-packages" />
 ### Required packages
@@ -100,19 +110,19 @@ DATASTORE_MAD = [
 <a name="nodes-one" />
 ### OpenNebula
 You have to install OpenNebula (i.e. installing the opennebula-node package, the shared directories, the network bridge, etc.). That means that the OpenNebula node should be installed as if it was going to run KVM Virtual Machines. You can follow the instructions in the official [OpenNebula documentation](http://docs.opennebula.org/4.14/design_and_installation/quick_starts/qs_centos7_kvm.html).
-<a name="nodes-docker" />
+
+<a name="front-docker" />
 ### Docker
-Then you have to install Docker, according to the [Docker documentation](https://docs.docker.com/engine/installation/linux/centos/).
+You have to install Docker, according to the official [Docker documentation](https://docs.docker.com/engine/installation/linux/centos/).
 
-_REMEMBER_ to install the certificates of your Docker registry in the proper directories. The most easy way to install the certificate is to copy it into the folder ```/etc/docker/certs.d/$HOSTNAME:5000/```. But you should copy it for the whole system in case that you want to use other commands (e.g. curl).
-
-For the case of CentOS 7, you can use a code like this:
+_REMEMBER_ to install the certificates of your Docker registry (from the frontend) in the proper directories (of the nodes). In case of CentOS 7, you can use the following code:
 
 ```bash
-mkdir -p /etc/docker/certs.d/$HOSTNAME:5000/
-cp /var/lib/docker-registry/certs/domain.crt /etc/docker/certs.d/$HOSTNAME\:5000/
-cp /var/lib/docker-registry/certs/domain.crt /etc/pki/tls/certs/
+scp oneadmin@FRONT_END_IP:/var/lib/docker-registry/certs/domain.crt /etc/pki/ca-trust/source/anchors/
+update-ca-trust extract
+service docker restart
 ```
+
 <a name="nodes-packages" />
 ### Required packages
 Now install the required packages: jq, xmlstarlet
@@ -121,8 +131,8 @@ Now install the required packages: jq, xmlstarlet
 yum -y install jq xmlstarlet
 ```
 
-<a name="nodes-onedock" />
-## Preparing ONE for ONEDock
+<a name="onedock" />
+# Preparing ONE for ONEDock
 
 You need to update the file ```/etc/sudoers.d/opennebula``` to add the file that will configure the network. You need to add the line
 
@@ -140,4 +150,20 @@ Also you need to add the ```oneadmin``` user to the ```docker``` group, in order
 
 ```bash
 usermod -aG docker oneadmin
+```
+
+<a name="issues" />
+# Issues
+
+#### Job for nfs-server.service failed because the control process exited with error code
+This error can happen during the OpenNebula installation. If you have issues with the _nfs_ service enable first the _rcpbind_ service and try again. To enable _rcpbind_ use the following commands:
+
+```bash
+systemctl enable rpcbind
+systemctl start rpcbind
+```
+#### Failed to connect socket to '/var/run/libvirt/libvirt-sock': No such file or directory
+If the frontend fails to add a new host and you see this error in the `/var/log/one/oned.log` file, make sure that you have the libvirt daemon running in the node that you want to add. To enable the daemon execute:
+```bash
+/usr/sbin/libvirtd -d
 ```
