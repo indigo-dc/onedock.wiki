@@ -11,7 +11,7 @@
       1. <a href="#nodes-docker">Docker</a>
       1. <a href="#nodes-packages">Required packages</a>
       1. <a href="#nodes-code">Full code for impatients</a>
-    1. <a href="#nodes-onedock">Preparing ONE for ONEDock</a>
+  1. <a href="#nodes-onedock">Preparing ONE for ONEDock</a>
 
 <a name="front" />
 # Front-end node
@@ -168,7 +168,7 @@ iface br0 inet dhcp
 EOT
 ```
 <a name="nodes-onedock" />
-## Preparing ONE for ONEDock
+# Preparing ONE for ONEDock
 
 You need to update the file ```/etc/sudoers.d/opennebula``` to add the file that will configure the network. You need to add the line
 
