@@ -14,5 +14,5 @@ Not at all, with only a few commands you can have your ONEDock installation read
 ## How can I use use it?
 A complete use case is described in the section [using ONEDock](https://github.com/indigo-dc/onedock/wiki/Using-ONEDock)
 
-## I want to use it now !
+## I want to use ONEDock now !
 If you want to check the wonderful capabilities of ONEDock but you don't want to mess with your machines, you can check the section [quick deployment of a testing environment](https://github.com/indigo-dc/onedock/wiki/Quick-deployment-of-a-testing-environment)
