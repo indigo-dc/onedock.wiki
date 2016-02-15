@@ -8,11 +8,11 @@ The concept of ONEDock is to configure Docker to act as an hypervisor. It behave
 
 For more questions related to ONEDock, please check the [FAQ](https://github.com/indigo-dc/onedock/wiki/FAQ:-General)
 
-## Is this difficult to install?
+## Is it difficult to install?
 Not at all, with only a few commands you can have your ONEDock installation ready. See [installation](https://github.com/indigo-dc/onedock/wiki/Installation) for more details.
 
-## How can I use use this?
+## How can I use use it?
 A complete use case is described in the section [using ONEDock](https://github.com/indigo-dc/onedock/wiki/Using-ONEDock)
 
-## But, I want to use it now !
+## I want to use it now !
 If you want to check the wonderful capabilities of ONEDock but you don't want to mess with your machines, you can check the section [quick deployment of a testing environment](https://github.com/indigo-dc/onedock/wiki/Quick-deployment-of-a-testing-environment)
