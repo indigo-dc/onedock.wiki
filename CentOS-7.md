@@ -155,6 +155,11 @@ usermod -aG docker oneadmin
 <a name="issues" />
 # Issues
 
+Most of the issues come from an incorrect configuration of OpenNebula or the docker registry: The main way to find what is causing the issue is checking the log files.
+
+The log file for ONEDock can be found in `/var/log/onedock.log`.
+The log of OpenNebula daemon is located in `/var/log/one/oned.log`.
+
 #### Job for nfs-server.service failed because the control process exited with error code
 This error can happen during the OpenNebula installation. If you have issues with the _nfs_ service enable first the _rcpbind_ service and try again. To enable _rcpbind_ use the following commands:
 
