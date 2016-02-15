@@ -11,7 +11,7 @@
       1. [Docker](https://github.com/indigo-dc/onedock/wiki/Ubuntu-14.04#docker-1)
       1. [Required packages](https://github.com/indigo-dc/onedock/wiki/Ubuntu-14.04#required-packages-1)
       1. [Full code for impatients](https://github.com/indigo-dc/onedock/wiki/Ubuntu-14.04#full-code-for-impatients)
-    1. [Preparing ONE for ONEDock](https://github.com/indigo-dc/onedock/wiki/Ubuntu-14.04#preparing-one-for-onedock)
+  1. [Preparing ONE for ONEDock](https://github.com/indigo-dc/onedock/wiki/Ubuntu-14.04#preparing-one-for-onedock)
 
 
 1. [CentOS 7](https://github.com/indigo-dc/onedock/wiki/CentOS-7)
@@ -26,4 +26,5 @@
       1. [OpenNebula](https://github.com/indigo-dc/onedock/wiki/CentOS-7#opennebula-1)
       1. [Docker](https://github.com/indigo-dc/onedock/wiki/CentOS-7#docker-1)
       1. [Required packages](https://github.com/indigo-dc/onedock/wiki/CentOS-7#required-packages-1)
-    1. [Preparing ONE for ONEDock](https://github.com/indigo-dc/onedock/wiki/CentOS-7#preparing-one-for-onedock)
+  1. [Preparing ONE for ONEDock](https://github.com/indigo-dc/onedock/wiki/CentOS-7#preparing-one-for-onedock)
+  1. [Installation Issues](https://github.com/indigo-dc/onedock/wiki/CentOS-7#issues)
