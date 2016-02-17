@@ -172,3 +172,6 @@ If the frontend fails to add a new host and you see this error in the `/var/log/
 ```bash
 /usr/sbin/libvirtd -d
 ```
+#### Can't connect the nfs system: mount.nfs: Connection timed out
+Most of the times this means that the firewall is blocking our NFS server.
+A nice tutorial to set up a nfs server and connect a client can be found [here](http://www.unixmen.com/setting-nfs-server-client-centos-7/).
