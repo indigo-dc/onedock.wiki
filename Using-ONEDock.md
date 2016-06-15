@@ -32,9 +32,9 @@ Then you have to create a image in the new datastore. An example (as oneadmin):
 ```bash
 $ cat > ubuntu-docker.tmpl << EOF
 NAME="ubuntu"
-PATH=docker://rastasheep/ubuntu-sshd
+PATH=docker://ubuntu:latest
 TYPE=OS
-DESCRIPTION="Ubuntu Trusty with SSHd"
+DESCRIPTION="Ubuntu"
 EOF
 $ oneimage create -d onedock ubuntu-docker.tmpl
 ```
