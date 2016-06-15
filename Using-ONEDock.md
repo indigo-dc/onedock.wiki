@@ -39,7 +39,7 @@ $ oneimage create -d onedock ubuntu-docker.tmpl
 ```
 
 The PATH can be set to a real image in docker hub (prepending _docker://_ and using the docker hub notation) or to a docker image file exported by using the command ```docker save```. In case that the path points to a docker resource, ONEDock will download it to the local registry to avoid that the internal nodes have to get it from the Internet.
-To be able to use the image you have to wait until it's in "rdy" state:
+To be able to use the image you have to wait until it's in "rdy" state.
 
 
 <a name="network" />
