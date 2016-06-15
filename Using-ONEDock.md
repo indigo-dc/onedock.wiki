@@ -22,7 +22,6 @@ TM_MAD=onedock
 EOF
 $ onedatastore create onedock.ds
 ```
-[[gifs/onedatastore.gif]]
 
 <a name="images" />
 # Creating images
@@ -38,10 +37,10 @@ DESCRIPTION="Ubuntu"
 EOF
 $ oneimage create -d onedock ubuntu-docker.tmpl
 ```
-[[gifs/oneimage.gif]]
+
 The PATH can be set to a real image in docker hub (prepending _docker://_ and using the docker hub notation) or to a docker image file exported by using the command ```docker save```. In case that the path points to a docker resource, ONEDock will download it to the local registry to avoid that the internal nodes have to get it from the Internet.
 To be able to use the image you have to wait until it's in "rdy" state:
-[[gifs/oneimage_ready.gif]]
+
 
 <a name="network" />
 # Creating a virtual network
@@ -59,7 +58,7 @@ AR=[TYPE = "IP4", IP = "172.17.10.1", SIZE = "100" ]
 EOF
 $ onevnet create docker-private.net
 ```
-[[gifs/onevnet.gif]]
+
 
 In this example we assume that the we are using the ```docker0``` bridge, and it allows packet forwarding and network access to the containers, but you can create your own bridges (e.g. br0, br1, etc.) to configure your network as usual.
 
@@ -87,7 +86,6 @@ Now you should add some virtualization hosts, as usual. You can use the onedock 
 ```bash
 $ onehost create $HOSTNAME -i onedock -v onedock -n dummy
 ```
-[[gifs/onehost.gif]]
 
 The use of $HOSTNAME in this particular case is for using the OpenNebula front-end as one of the hosts on which to deploy containers.
 
@@ -99,11 +97,9 @@ Finally you can deploy one Docker container out of that image:
 ```bash
 onevm create --memory 512 --cpu 1 --disk ubuntu --nic private --net_context
 ```
-[[gifs/onevm.gif]]
 (where the parameter --disk ubuntu points to the just created image id).
 
-To be able to use the container you have to wait until it's in "runn" state:
-[[gifs/onevm_ready.gif]]
+To be able to use the container you have to wait until it's in "runn" state.
 
 Notice that the very same OpenNebula interfaces are used but instead of deploying a VM, a Docker container.
 You can see how the container uses the resources available from onehost and how the image is deployed as a docker container:
